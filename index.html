@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Safia Idriss - Plateforme de Cours</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: #f2f2f2;
+            color: #333;
+        }
+
+        header {
+            background-color: #2c3e50;
+            color: white;
+            text-align: center;
+            padding: 30px 20px;
+        }
+
+        header img {
+            width: 160px;
+            height: 160px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 4px solid white;
+        }
+
+        nav {
+            background-color: #34495e;
+            padding: 10px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        section {
+            max-width: 900px;
+            margin: 20px auto;
+            background-color: white;
+            padding: 30px;
+            border-radius: 5px;
+            box-shadow: 0 0 8px rgba(0, 0, 0, 0.1);
+        }
+
+        h2 {
+            color: #2c3e50;
+        }
+
+        form input,
+        form textarea {
+            width: 100%;
+            padding: 10px;
+            margin-bottom: 10px;
+        }
+
+        button {
+            padding: 10px 15px;
+            background-color: #2c3e50;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #1a252f;
+        }
+
+        #messageConfirmation {
+            color: green;
+            font-weight: bold;
+            margin-top: 10px;
+        }
+
+        footer {
+            background-color: #2c3e50;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <img src="safia.jpg" alt="Photo de Safia">
+        <h1>Safia Idriss</h1>
+        <p>Étudiante à l’ENASTIC - 2ème Année</p>
+        <p>📞 +235 66 12 34 56 | ✉ safia.cours@example.com</p>
+    </header>
+
+    <nav>
+        <a href="#math">Mathématiques</a>
+        <a href="#pc">Physique-Chimie</a>
+        <a href="#hg">Histoire-Géographie</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <section id="math">
+        <h2>📘 Mathématiques</h2>
+
+        <h3>Exercice : Résoudre 2x + 6 = 14</h3>
+        <p>2x = 8</p>
+        <p>x = 4</p>
+
+        <h3>Exercice : Aire d’un rectangle</h3>
+        <p>Longueur = 7 cm, largeur = 3 cm</p>
+        <p>A = 7 × 3 = 21 cm²</p>
+    </section>
+
+    <section id="pc">
+        <h2>💻 Physique-Chimie</h2>
+
+        <h3>Loi d’Ohm</h3>
+        <p>R = 4 Ω, I = 5 A</p>
+        <p>U = R × I = 20 V</p>
+
+        <h3>Vitesse</h3>
+        <p>Distance = 150 m, Temps = 30 s</p>
+        <p>V = 150 / 30 = 5 m/s</p>
+    </section>
+
+    <section id="hg">
+        <h2>🌍 Histoire-Géographie</h2>
+
+        <h3>Question</h3>
+        <p>En quelle année a commencé la Deuxième Guerre mondiale ?</p>
+        <p><strong>Réponse :</strong> 1939</p>
+
+        <h3>Capitale du Tchad</h3>
+        <p><strong>Réponse :</strong> N'Djamena</p>
+    </section>
+
+    <section id="contact">
+        <h2>📩 Contact</h2>
+
+        <form onsubmit="return envoyerMessage()">
+            <input type="text" placeholder="Votre nom" required>
+            <input type="email" placeholder="Votre email" required>
+            <textarea rows="5" placeholder="Votre message" required></textarea>
+            <button type="submit">Envoyer</button>
+        </form>
+
+        <p id="messageConfirmation"></p>
+    </section>
+
+    <footer>
+        © 2026 - Safia Idriss | Tous droits réservés
+    </footer>
+
+    <script>
+        function envoyerMessage() {
+            document.getElementById("messageConfirmation").innerText =
+                "Merci ! Votre message a été envoyé avec succès.";
+            return false;
+        }
+    </script>
+
+</body>
+
+</html>
